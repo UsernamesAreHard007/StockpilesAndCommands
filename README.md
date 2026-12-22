@@ -16,6 +16,8 @@ Adds **Fuel Limit** and **MSP Limit** drop-downs directly to each colony's **Ind
 
 Pick a preset or type any amount (`250m`, `1.5b`, `50k`, `500000`). Setting **No limit** keeps vanilla behaviour.
 
+<img width="809" height="99" alt="Screenshot 2026-12-22 164054" src="https://github.com/user-attachments/assets/852799f3-2bf7-4820-abf6-07b83c8fac56" />
+
 > [!CAUTION]
 > **Do not report bugs on a modded save file.** Never submit bug reports to the Aurora developer using a save file created or played with this (or any other) mod installed.
 
