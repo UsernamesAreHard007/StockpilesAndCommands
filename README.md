@@ -25,6 +25,10 @@ Pick a preset or type any amount (`250m`, `1.5b`, `50k`, `500000`). Setting **No
 
 In vanilla Aurora, fuel refineries and maintenance facilities run indefinitely until stopped manually, burning through Sorium, minerals, and wealth past what you want stockpiled. Likewise, unloading to a colony or station either dumps everything or ends immediately when the target fills up. This mod consolidates per-colony production caps, limit-aware colony orders, reserve-protecting refuels, and wait-until-minimum station unloads into a single AuroraPatch mod.
 
+## Other Info
+I have not yet tested Deep Space Populations and how this will interact with them.
+The limits are stored in a .json file in the StockpilesAndCommands patch folder. 
+
 ## Install
 
 1. **Remove old 2.7.1 folders** if present: delete `Patches\MspStockpileLimitMod`, `Patches\FuelStockpileLimitMod`, and `Patches\StationUnloadOrdersMod`.
